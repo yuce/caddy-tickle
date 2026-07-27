@@ -1,0 +1,1 @@
+# Tickle Adapter for Caddy

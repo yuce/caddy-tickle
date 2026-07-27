@@ -1,0 +1,28 @@
+apps.http.servers.hello: {
+    listen: [
+        | localhost:2020
+    ]
+
+    routes: [
+        {
+            match: [{host: ["example.com"]}]
+            terminal: true
+            handle: [
+                {
+                    handler: "subroute"
+                    routes: [
+                        {
+                            handle: [
+                                {
+                                    handler: "reverse_proxy"
+                                    upstreams: [{dial: "localhost:8000"}]
+                                }
+                            ]
+
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
