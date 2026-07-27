@@ -3,9 +3,12 @@ module codeberg.org/yuce/caddy-tickle
 go 1.26
 
 require (
-	codeberg.org/yuce/go-tickle v0.1.3 // indirect
+	codeberg.org/yuce/go-tickle v0.1.3
+	github.com/caddyserver/caddy/v2 v2.11.4
+)
+
+require (
 	github.com/beorn7/perks v1.0.1 // indirect
-	github.com/caddyserver/caddy/v2 v2.11.4 // indirect
 	github.com/caddyserver/certmagic v0.25.3 // indirect
 	github.com/caddyserver/zerossl v0.1.5 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
