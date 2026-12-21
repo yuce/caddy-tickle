@@ -3,8 +3,8 @@ module codeberg.org/yuce/caddy-tickle
 go 1.27
 
 require (
-	codeberg.org/yuce/go-tickle v0.4.0
 	github.com/caddyserver/caddy/v2 v2.11.4
+	github.com/yuce/go-tkl v0.4.2
 )
 
 require (

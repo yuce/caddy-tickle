@@ -1,13 +1,5 @@
 code.pfad.fr/check v1.1.0 h1:GWvjdzhSEgHvEHe2uJujDcpmZoySKuHQNrZMfzfO0bE=
 code.pfad.fr/check v1.1.0/go.mod h1:NiUH13DtYsb7xp5wll0U4SXx7KhXQVCtRgdC96IPfoM=
-codeberg.org/yuce/go-tickle v0.1.3 h1:6dJgP8dfdeEUDxHwT0EbhkvA4q4QGd8B5fqDTpGN+l0=
-codeberg.org/yuce/go-tickle v0.1.3/go.mod h1:MHoGkCjdokTPz1GBnBO0ZrfabBMt9puGD3Mgg+mvj6Q=
-codeberg.org/yuce/go-tickle v0.3.1 h1:PfjmiaGlYcLQxBmmsQV2oJlphmvttV1N0eedHCxyBrk=
-codeberg.org/yuce/go-tickle v0.3.1/go.mod h1:+L1rrPhUR/TfnQwCTFRdXEGAqO90IHoZtdRBcJ7mhcY=
-codeberg.org/yuce/go-tickle v0.3.3 h1:FaVtejI4E9RgG2awcjanjArpgF3AILNVYSwChddodpM=
-codeberg.org/yuce/go-tickle v0.3.3/go.mod h1:+L1rrPhUR/TfnQwCTFRdXEGAqO90IHoZtdRBcJ7mhcY=
-codeberg.org/yuce/go-tickle v0.4.0 h1:pZzF8VRAmOqWJpAtdWhD2nzIyvPsOmb+GnadWGNbg50=
-codeberg.org/yuce/go-tickle v0.4.0/go.mod h1:+L1rrPhUR/TfnQwCTFRdXEGAqO90IHoZtdRBcJ7mhcY=
 github.com/beorn7/perks v1.0.1 h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=
 github.com/beorn7/perks v1.0.1/go.mod h1:G2ZrVWU2WbWT9wwq4/hrbKbnv/1ERSJQ0ibhJ6rlkpw=
 github.com/caddyserver/caddy/v2 v2.11.4 h1:XKxkMTgNSizEvKG6QHue6cAsFOteU2qA61w2tKkCWi0=
@@ -56,6 +48,8 @@ github.com/quic-go/quic-go v0.59.1 h1:0Gmua0HW1Tv7ANR7hUYwRyD0MG5OJfgvYSZasGZzBi
 github.com/quic-go/quic-go v0.59.1/go.mod h1:upnsH4Ju1YkqpLXC305eW3yDZ4NfnNbmQRCMWS58IKU=
 github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=
 github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
+github.com/yuce/go-tkl v0.4.2 h1:m7OOpCYPyiLga7fZ7PH1eBcPEnKYbRz8Io0xhtTsZsI=
+github.com/yuce/go-tkl v0.4.2/go.mod h1:9pg92wkGZfMPVFG5mrHB8Ik92a1i+3PY2gxq6naPxbQ=
 github.com/zeebo/assert v1.1.0 h1:hU1L1vLTHsnO8x8c9KAR5GmM5QscxHg5RNU5z5qbUWY=
 github.com/zeebo/assert v1.1.0/go.mod h1:Pq9JiuJQpG8JLJdtkwrJESF0Foym2/D9XMU5ciN/wJ0=
 github.com/zeebo/blake3 v0.2.4 h1:KYQPkhpRtcqh0ssGYcKLG1JYvddkEA8QwCM/yBqhaZI=

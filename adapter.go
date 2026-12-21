@@ -16,8 +16,8 @@ package caddy_tickle
 import (
 	"encoding/json"
 
-	"codeberg.org/yuce/go-tickle"
 	"github.com/caddyserver/caddy/v2/caddyconfig"
+	"github.com/yuce/go-tkl"
 )
 
 var _ caddyconfig.Adapter = (*Adapter)(nil)
@@ -28,7 +28,7 @@ type Adapter struct{}
 // Adapt converts a Tickle document to JSON
 func (a Adapter) Adapt(body []byte, options map[string]any) (result []byte, warnings []caddyconfig.Warning, err error) {
 	m := map[string]any{}
-	if err := tickle.Parse(body, m); err != nil {
+	if err := tkl.Parse(body, m); err != nil {
 		return nil, nil, err
 	}
 	res, err := json.Marshal(m)
